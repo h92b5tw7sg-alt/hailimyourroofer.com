@@ -1,0 +1,64 @@
+A STEP ABOVE ROOFING - HAIL TEXT SCRIPTS
+Replace [PHONE], [LINK], [NAME], [REP] before sending.
+Every marketing text ends with "Reply STOP to opt out." Don't remove it.
+
+=====================================================
+WHO YOU CAN MASS-TEXT
+=====================================================
+OK:  Past customers, people who called or filled out the form,
+     your own contacts/friends who gave you their number.
+NO:  Purchased lists, scraped numbers, "everyone in Quail Creek."
+     Under the federal TCPA and Oklahoma's Telephone Solicitation Act,
+     unsolicited marketing texts can run $500-$1,500 PER TEXT,
+     and plaintiff lawyers target storm-chaser texting campaigns.
+     For cold neighborhoods use geofence ads, door hangers, and mailers.
+
+=====================================================
+1) MASS BLAST - past customers / your own contacts
+=====================================================
+Hi [NAME], it's [REP] with A Step Above Roofing. Baseball-size hail hit north OKC & Edmond. Most policies cover hail, and we're doing free roof inspections this week. Book here: [LINK] or call [PHONE]. Reply STOP to opt out.
+
+--- Short version (fits in 1 text) ---
+A Step Above Roofing: Baseball hail hit N. OKC/Edmond. Free roof inspection this week - [LINK] or [PHONE]. Reply STOP to opt out.
+
+=====================================================
+2) REFERRAL ASK - past customers (send after #1)
+=====================================================
+Hi [NAME], know any neighbors who got hit by the hail? We'll take care of them like we took care of you. Send them [LINK]. Thanks! - [REP], A Step Above Roofing. Reply STOP to opt out.
+
+=====================================================
+3) INSTANT AUTO-REPLY - after form submit or missed call
+   (set this in RingCentral as the missed-call / after-hours text)
+=====================================================
+Thanks for contacting A Step Above Roofing! We got your request and will call you shortly to schedule your free inspection. Active leak? Reply LEAK and we'll prioritize an emergency tarp.
+
+=====================================================
+4) FOLLOW-UP SEQUENCE - leads who haven't booked
+=====================================================
+Day 1 (no answer):
+Hi [NAME], it's [REP] with A Step Above Roofing. Tried calling about your free hail inspection at [ADDRESS]. What time works best tomorrow? Reply STOP to opt out.
+
+Day 3:
+Hi [NAME], still have openings this week for your free roof inspection. Hidden hail damage turns into leaks, especially in winter. Want me to hold a spot? Reply STOP to opt out.
+
+Day 7 (last):
+Hi [NAME], last check-in from A Step Above Roofing. If you've got another roofer, no worries. If not, we're here: [PHONE]. Reply STOP to opt out.
+
+=====================================================
+5) APPOINTMENT CONFIRMATION
+=====================================================
+Confirmed: [REP] from A Step Above Roofing will be at [ADDRESS] on [DAY] at [TIME] for your free inspection. You don't need to be home, but it helps. Reply C to confirm or call [PHONE] to reschedule.
+
+=====================================================
+6) POST-INSPECTION
+=====================================================
+Hi [NAME], your inspection report is done. [REP] found hail damage consistent with a full replacement claim. Ready to file? We'll walk you through it: [PHONE]
+
+=====================================================
+SENDING TIPS
+=====================================================
+- Use RingCentral SMS (you already have it). Register the number for
+  business texting (10DLC) first or carriers will block bulk sends.
+- Send 9am-8pm local time only.
+- Remove anyone who replies STOP immediately.
+- Text from the same number the ads and landing page use.
